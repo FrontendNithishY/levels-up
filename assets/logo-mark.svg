@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 2 112 116" role="img" aria-label="Levels Up">
+  <defs>
+    <linearGradient id="arrow" x1="34" y1="100" x2="100" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12a077"/>
+      <stop offset="0.55" stop-color="#2ecfa4"/>
+      <stop offset="1" stop-color="#63f2c2"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(45 60 60)">
+    <rect x="52" y="32" width="16" height="52" fill="url(#arrow)"/>
+    <path d="M39 38 60 7 81 38Z" fill="url(#arrow)"/>
+  </g>
+  <g>
+    <g transform="translate(10 84)">
+      <path d="M0 7 12 1 24 7 12 13Z" fill="#54e6b8"/>
+      <path d="M0 7 12 13 12 31 0 25Z" fill="#22345f"/>
+      <path d="M12 13 24 7 24 25 12 31Z" fill="#101c38"/>
+    </g>
+    <g transform="translate(30 68)">
+      <path d="M0 7 12 1 24 7 12 13Z" fill="#46ddb2"/>
+      <path d="M0 7 12 13 12 31 0 25Z" fill="#1b2a52"/>
+      <path d="M12 13 24 7 24 25 12 31Z" fill="#0d1830"/>
+    </g>
+    <g transform="translate(50 52)">
+      <path d="M0 7 12 1 24 7 12 13Z" fill="#3ad6ab"/>
+      <path d="M0 7 12 13 12 31 0 25Z" fill="#16264d"/>
+      <path d="M12 13 24 7 24 25 12 31Z" fill="#0a1429"/>
+    </g>
+  </g>
+</svg>
